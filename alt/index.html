@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chandrani Saha · CS @ IIIT Hyderabad · Portfolio</title>
+  <meta name="description" content="Chandrani Saha, computer science student at IIIT Hyderabad: research in molecular simulation, internships at Chubb and Typeflo.io, and systems, algorithms and product projects.">
+  <meta name="theme-color" content="#07040d">
+  <meta property="og:title" content="Chandrani Saha · Computer Science, IIIT Hyderabad">
+  <meta property="og:description" content="Systems, algorithms, research and products. Portfolio and résumé of Chandrani Saha.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c084fc'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2307040d'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='28' text-anchor='middle' fill='url(%23g)'%3ECS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="../assets/alt-GIxlPh_W.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="stylesheet" crossorigin href="../assets/alt-E3pOC2Dy.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Chandrani Saha, back to top" data-cursor="TOP">
+      <span class="brand-mark" aria-hidden="true">CS</span><span class="brand-slash">/</span><span class="brand-name">chandrani.saha</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#beyond">Beyond</a>
+      <a href="../" class="nav-main">Main site ↗</a>
+    </nav>
+    <a class="btn btn-sm nav-cta" href="#contact" data-magnetic>Contact</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <canvas class="hero-bg" id="hero-bg" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-top mono">
+          <span class="pill"><i class="dot-live"></i> Undergraduate researcher · CCNSB</span>
+          <span class="hero-coords">[ Portfolio / 2026 ] · Hyderabad, India</span>
+        </div>
+        <h1 class="hero-name" id="hero-name">
+          <span class="hn-line">Chandrani</span>
+          <span class="hn-line hn-outline">Saha</span>
+          <canvas id="name-canvas" aria-hidden="true"></canvas>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-role"><span class="mono kicker">CS @ IIIT Hyderabad</span><span id="hero-tagline"></span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-magnetic data-cursor="GO"><span>See projects</span><i aria-hidden="true">→</i></a>
+            <a class="btn" href="#contact" data-magnetic data-cursor="SAY HI"><span>Get in touch</span></a>
+          </div>
+        </div>
+        <p class="hero-hint mono" aria-hidden="true"><span class="hint-fine">move over the name · click to explode</span><span class="hint-touch">tap the name to explode it</span></p>
+      </div>
+      <a class="scroll-cue mono" href="#about" aria-label="Scroll to about">scroll <i aria-hidden="true"></i></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="ticker"></div></div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>01</span><i></i>About</div>
+        <div class="about-grid">
+          <h2 id="about-h" class="display reveal">A CS student <span class="outline">who</span> <span class="grad">builds things.</span></h2>
+          <div class="about-copy reveal">
+            <p class="lede" id="about-lede"></p>
+            <p id="about-more"></p>
+            <ul class="facts mono" id="about-facts"></ul>
+          </div>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>02</span><i></i>Research &amp; experience</div>
+        <h2 id="work-h" class="display reveal">Research <span class="outline">&amp;</span> <span class="grad">work.</span></h2>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>03</span><i></i>Featured projects</div>
+        <div class="sec-head">
+          <h2 id="projects-h" class="display reveal">Selected <span class="grad">work.</span></h2>
+          <p class="sec-sub reveal">Systems code, a game, a desktop app and a solver. Each one is something you can open and run.</p>
+        </div>
+        <div class="projects" id="project-list"></div>
+        <h3 class="sub-h reveal"><span class="mono">+</span> Also built</h3>
+        <div class="also" id="also-list"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education" aria-labelledby="edu-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>04</span><i></i>Education &amp; honours</div>
+        <h2 id="edu-h" class="display reveal">Education <span class="outline">&amp;</span> <span class="grad">honours.</span></h2>
+        <div class="edu-grid" id="edu"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>05</span><i></i>Skills</div>
+        <div class="sec-head">
+          <h2 id="skills-h" class="display reveal">The <span class="grad">toolbox.</span></h2>
+          <p class="sec-sub reveal mono-hint"><span class="hint-fine">Click a chip. It will survive.</span><span class="hint-touch">Tap a chip. It will survive.</span></p>
+        </div>
+        <div class="skills" id="skill-groups"></div>
+      </div>
+      <div class="marquee marquee-alt" aria-hidden="true"><div class="marquee-track reverse" id="ticker2"></div></div>
+    </section>
+
+    <!-- BEYOND -->
+    <section class="section" id="beyond" aria-labelledby="beyond-h">
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>06</span><i></i>Beyond code</div>
+        <div class="sec-head">
+          <h2 id="beyond-h" class="display reveal">Beyond <span class="grad">code.</span></h2>
+          <p class="sec-sub reveal" id="beyond-lede"></p>
+        </div>
+        <ul class="roles" id="roles"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-h">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sec-label mono reveal"><span>07</span><i></i>Contact</div>
+        <h2 id="contact-h" class="display contact-h reveal"><span class="outline">Let’s</span> <span class="grad">talk.</span></h2>
+        <p class="sec-sub reveal">Internships, research, a project, or just hello. Email is best.</p>
+        <a class="contact-mail reveal" id="contact-mail" data-cursor="WRITE"></a>
+        <div class="contact-links reveal" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner mono">
+      <span>© 2026 Chandrani Saha</span>
+      <span class="footer-mid">Hyderabad, India</span>
+      <a href="../" data-cursor="BACK">← Back to the main site</a>
+    </div>
+  </footer>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"><span id="cursor-label"></span></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+</body>
+</html>
