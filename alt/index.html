@@ -8,33 +8,34 @@
   <meta name="theme-color" content="#0f0809">
   <meta property="og:title" content="Chandrani Saha · Computer Science, IIIT Hyderabad">
   <meta property="og:description" content="Systems, algorithms, research and products. Portfolio and résumé of Chandrani Saha.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237a1f2b'/%3E%3Ctext x='32' y='42.5' font-family='Georgia,Times New Roman,serif' font-size='29' font-weight='700' letter-spacing='-1' text-anchor='middle' fill='%23f6e9e6'%3ECS%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%237a1f2b%27/%3E%3Cpath d=%27M9 14.5 15 20l-6 5.5%27 fill=%27none%27 stroke=%27%23f6e9e6%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3Crect x=%2719%27 y=%2724%27 width=%2712%27 height=%273.2%27 rx=%271.4%27 fill=%27%23e2a9ac%27/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="../assets/alt-r4.js"></script>
+  <script type="module" crossorigin src="../assets/alt-r5.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="stylesheet" crossorigin href="../assets/alt-r4.css">
+  <link rel="stylesheet" crossorigin href="../assets/alt-r5.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="nav">
-    <a class="brand" href="#top" aria-label="Chandrani Saha, back to top" data-cursor="TOP">
-      <span class="brand-mark" aria-hidden="true">CS</span><span class="brand-name">Chandrani Saha</span>
+  <header class="rail" id="nav">
+    <a class="mark" href="#top" aria-label="Chandrani Saha, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#7a1f2b"/><path d="M9 14.5 15 20l-6 5.5" fill="none" stroke="#f6e9e6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect class="mark-cursor" x="19" y="24.2" width="12" height="2.8" rx="1.2" fill="#e2a9ac"/></svg>
     </a>
     <nav class="nav-links" id="nav-links" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#beyond">Beyond</a>
+      <a href="#about"><b>01</b>About</a>
+      <a href="#work"><b>02</b>Work</a>
+      <a href="#projects"><b>03</b>Projects</a>
+      <a href="#education"><b>04</b>Education</a>
+      <a href="#skills"><b>05</b>Skills</a>
+      <a href="#beyond"><b>06</b>Beyond</a>
+      <a href="#contact"><b>07</b>Contact</a>
       <a href="../" class="nav-main">Main site ↗</a>
     </nav>
-    <a class="btn btn-sm nav-cta" href="#contact" data-magnetic>Contact</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
   </header>
+  <a class="side-mail" href="mailto:chandranisaha2006@gmail.com">chandranisaha2006@gmail.com</a>
 
   <main id="main">
     <!-- HERO -->
@@ -94,7 +95,7 @@
         <div class="sec-label mono reveal"><span>03</span><i></i>Featured projects</div>
         <div class="sec-head">
           <h2 id="projects-h" class="display reveal">Selected <span class="grad">work.</span></h2>
-          <p class="sec-sub reveal">Systems code, a game, a desktop app and a solver. Each one is something you can open and run.</p>
+          <p class="sec-sub reveal">Systems code, a game, a search engine and a solver. Each one is something you can open and run.</p>
         </div>
         <div class="projects" id="project-list"></div>
         <h3 class="sub-h reveal"><span class="mono">+</span> Also built</h3>
@@ -139,9 +140,20 @@
       <div class="contact-glow" aria-hidden="true"></div>
       <div class="wrap">
         <div class="sec-label mono reveal"><span>07</span><i></i>Contact</div>
-        <h2 id="contact-h" class="display contact-h reveal"><span class="outline">Let’s</span> <span class="grad">talk.</span></h2>
-        <p class="sec-sub reveal">Internships, research, a project, or just hello. Email is best.</p>
-        <a class="contact-mail reveal" id="contact-mail" data-cursor="WRITE"></a>
+        <p class="contact-status mono reveal"><i class="dot-live"></i>Open to internships · 2027</p>
+        <h2 id="contact-h" class="display contact-h reveal">Got a hard <span class="grad">problem?</span><br><span class="outline">Let’s</span> talk.</h2>
+        <p class="sec-sub reveal">Slow systems, strange bugs, research that needs real code. Send me an internship, a research idea, or the bug that has beaten you. Email works best.</p>
+        <div class="contact-term reveal">
+          <div class="ct-bar mono"><i></i><i></i><i></i><span>~/contact</span></div>
+          <div class="ct-body">
+            <p class="ct-line mono"><span class="ct-pr">$</span> mail</p>
+            <a class="contact-mail" id="contact-mail"></a>
+            <div class="ct-actions">
+              <button type="button" class="btn" id="copy-mail"><span>Copy email</span></button>
+              <span class="ct-note mono" id="copy-note" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
         <div class="contact-links reveal" id="contact-links"></div>
       </div>
     </section>
@@ -158,6 +170,28 @@
   <canvas id="fx" aria-hidden="true"></canvas>
   <div class="cursor-ring" id="cursor-ring" aria-hidden="true"><span id="cursor-label"></span></div>
   <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-mail'), note = document.getElementById('copy-note');
+      var mail = 'chandranisaha2006@gmail.com', t;
+      var done = function (msg) { note.textContent = msg; clearTimeout(t); t = setTimeout(function () { note.textContent = ''; }, 2600); };
+      var fallback = function () {
+        var ta = document.createElement('textarea'), ok = false;
+        ta.value = mail; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0';
+        document.body.appendChild(ta); ta.select();
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        ta.remove();
+        if (ok) return done('copied to clipboard');
+        var r = document.createRange(), s = window.getSelection();
+        r.selectNodeContents(document.getElementById('contact-mail')); s.removeAllRanges(); s.addRange(r);
+        done('selected, press Ctrl+C to copy');
+      };
+      btn.addEventListener('click', function () {
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(mail).then(function () { done('copied to clipboard'); }, fallback);
+        else fallback();
+      });
+    })();
+  </script>
 
 </body>
 </html>
